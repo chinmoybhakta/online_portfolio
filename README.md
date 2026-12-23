@@ -117,6 +117,13 @@ This is not a conventional static resume page. It combines editorial design, loc
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 </div>
 
@@ -185,9 +192,9 @@ The repository includes `.nojekyll`, so its static files are served without Jeky
 
 ## Education
 
-- **B.Sc. Computer Science & Engineering** — NITER, 2022–2025
-- **Higher Secondary Certificate (Science)** — Govt. Syed Hatem Ali College
-- **Secondary School Certificate (Science)** — Barisal Zilla School
+- **B.Sc. Computer Science & Engineering** — NITER, 2022–Present, current CGPA 3.69
+- **Higher Secondary Certificate (Science)** — Govt. Syed Hatem Ali College, GPA 5.00/5.00
+- **Secondary School Certificate (Science)** — Barisal Zilla School, GPA 5.00/5.00
 
 ---
 
